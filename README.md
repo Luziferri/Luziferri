@@ -51,9 +51,9 @@
 
 <div align="center">
   <h3>GitHub Stats</h3>
-  <img height="165px" src="https://github-readme-stats-rickstaa.vercel.app/api?username=Luziferri&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=ffffff&icon_color=9c27b0&text_color=ffffff" />
+  <img height="165px" src="./profile/stats.svg" />
   <br>
-  <img height="165px" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=Luziferri&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=ffffff&text_color=ffffff" />
+  <img height="165px" src="./profile/top-langs.svg" />
 </div>
 
 </td>
