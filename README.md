@@ -1,9 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:003B1F,100:00FF9C&height=220&section=header&text=~/ricardo-janz&fontSize=58&fontColor=00FF9C&animation=fadeIn&fontAlignY=38&desc=root%40portugal%20%E2%80%94%20Programador%20%26%20Web%20Designer&descAlignY=60&descSize=17" alt="Ricardo Janz" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=800&color=00FF9C&center=true&vCenter=true&width=640&lines=%24+whoami;%3E+Ricardo+Janz;%24+cat+stack.txt;%3E+C%23+%7C+Python+%7C+React+%7C+Node.js;%24+echo+%24MISSAO;%3E+C%C3%B3digo+limpo+%26+arquitetura+robusta_" alt="Terminal" />
+  <img width="100%" src="./profile/header.svg" alt="ricardo@portugal:~$ whoami — Ricardo Janz" />
 </p>
 
 <p align="center">
@@ -64,5 +60,5 @@ ricardo@portugal:~$ echo $STATUS
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,40:003B1F,100:000000&height=110&section=footer" alt="" />
+  <img width="100%" src="./profile/footer.svg" alt="exit" />
 </p>
