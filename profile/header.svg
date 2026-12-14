@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#00FF9C" fill-opacity="0.035"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="c1"><rect class="t1" x="60" y="70" height="40" width="0"/></clipPath>
+    <clipPath id="c2"><rect class="t2" x="60" y="118" height="110" width="0"/></clipPath>
+    <clipPath id="c3"><rect class="t3" x="60" y="238" height="40" width="0"/></clipPath>
+    <style>
+      text{font-family:'Fira Code','JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Courier New',monospace}
+      .t1{animation:type1 1.2s steps(26) .3s forwards}
+      .t2{animation:type2 1.4s steps(12) 1.7s forwards}
+      .t3{animation:type3 1.8s steps(34) 3.3s forwards}
+      @keyframes type1{to{width:560px}}
+      @keyframes type2{to{width:740px}}
+      @keyframes type3{to{width:700px}}
+      .cur{opacity:0;animation:blink 1s steps(1) 5.1s infinite}
+      .info{opacity:0;animation:fade .6s ease 5.2s forwards}
+      @keyframes fade{to{opacity:1}}
+      @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      .dim{fill:#3FB27F}
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="#000000"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="none" stroke="#00FF9C" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="38" rx="14" fill="#0A1A12"/>
+  <rect x="1" y="26" width="1198" height="13" fill="#0A1A12"/>
+  <line x1="1" y1="39" x2="1199" y2="39" stroke="#00FF9C" stroke-opacity="0.25"/>
+  <circle cx="28" cy="20" r="7" fill="#FF5F56"/>
+  <circle cx="52" cy="20" r="7" fill="#FFBD2E"/>
+  <circle cx="76" cy="20" r="7" fill="#27C93F"/>
+  <text x="600" y="25" text-anchor="middle" font-size="14" class="dim">ricardo@portugal: ~ — bash — 120×32</text>
+
+  <g clip-path="url(#c1)">
+    <text x="60" y="100" font-size="22" fill="#00FF9C">ricardo@portugal:~$ <tspan fill="#E6EDF3">whoami</tspan></text>
+  </g>
+  <g clip-path="url(#c2)" filter="url(#glow)">
+    <text x="58" y="198" font-size="80" font-weight="700" fill="#00FF9C" letter-spacing="2">RICARDO JANZ</text>
+  </g>
+  <g clip-path="url(#c3)">
+    <text x="60" y="266" font-size="22" fill="#00FF9C">&gt; <tspan fill="#E6EDF3">Programador &amp; Web Designer</tspan></text>
+  </g>
+  <rect class="cur" x="742" y="246" width="13" height="26" fill="#00FF9C"/>
+
+  <g class="info" font-size="17">
+    <line x1="820" y1="70" x2="820" y2="285" stroke="#00FF9C" stroke-opacity="0.25"/>
+    <text x="850" y="96" fill="#00FF9C" font-weight="700">ricardo<tspan fill="#E6EDF3">@</tspan>github</text>
+    <text x="850" y="112" class="dim">─────────────────────</text>
+    <text x="850" y="140" fill="#00FF9C">OS    <tspan fill="#E6EDF3">Portugal</tspan></text>
+    <text x="850" y="168" fill="#00FF9C">Role  <tspan fill="#E6EDF3">Backend · Frontend</tspan></text>
+    <text x="850" y="196" fill="#00FF9C">Stack <tspan fill="#E6EDF3">C# · Python · React</tspan></text>
+    <text x="850" y="224" fill="#00FF9C">Work  <tspan fill="#E6EDF3">Nexum Domotics</tspan></text>
+    <text x="850" y="252" fill="#00FF9C">Mode  <tspan fill="#E6EDF3">sempre a aprender</tspan></text>
+    <rect x="850" y="268" width="22" height="10" fill="#00FF9C"/><rect x="876" y="268" width="22" height="10" fill="#00C77A"/><rect x="902" y="268" width="22" height="10" fill="#1F6F4A"/><rect x="928" y="268" width="22" height="10" fill="#0A3D26"/><rect x="954" y="268" width="22" height="10" fill="#E6EDF3"/><rect x="980" y="268" width="22" height="10" fill="#3FB27F"/>
+  </g>
+  <rect width="1200" height="320" rx="14" fill="url(#scan)"/>
+</svg>
