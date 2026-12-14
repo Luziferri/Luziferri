@@ -17,7 +17,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=C77DFF&icon_color=9C27B0&text_color=E6EDF3&ring_color=9C27B0&border_radius=12&custom_title=Estatísticas no GitHub
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9&ring_color=00FF9C&border_radius=6&custom_title=$ git stats
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -25,7 +25,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C77DFF&text_color=E6EDF3&border_radius=12&custom_title=Linguagens mais usadas
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=00FF9C&text_color=C9D1D9&border_radius=6&custom_title=$ top --langs
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -33,7 +33,7 @@ jobs:
         continue-on-error: true
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=${{ github.repository_owner }}&hide_border=true&background=0D1117&ring=9C27B0&fire=C77DFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C77DFF&sideLabels=C77DFF&dates=8B949E&stroke=30363D&border_radius=12&locale=pt
+          options: user=${{ github.repository_owner }}&hide_border=true&background=000000&ring=00FF9C&fire=00FF9C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00FF9C&dates=8B949E&stroke=1F6F4A&border_radius=6&locale=pt
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
