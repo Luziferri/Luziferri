@@ -8,12 +8,12 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Estat&#237;sticas no GitHub, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  : 189, Total PRs: 1, Total Issues: 1, Contributed to (last year): 1</desc>
+        <title id="titleId">$ git stats, Rank: C</title>
+        <desc id="descId">Total Stars Earned: 2, Total Commits  : 192, Total PRs: 1, Total Issues: 1, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #C77DFF;
+            fill: #00FF9C;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #E6EDF3;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #C9D1D9;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #E6EDF3;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #C9D1D9;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #9C27B0;
+      fill: #00FF9C;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #9C27B0;
+      stroke: #00FF9C;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #9C27B0;
+      stroke: #00FF9C;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 241.52426100171172;
+        stroke-dashoffset: 241.4479320691149;
       }
     }
   
@@ -114,11 +114,11 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="12"
+          rx="6"
           height="99%"
           stroke="#e4e2e2"
           width="466"
-          fill="#0D1117"
+          fill="#000000"
           stroke-opacity="0"
         />
 
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Estat&#237;sticas no GitHub</text>
+      >$ git stats</text>
     </g>
       </g>
     
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >189</text>
+      >192</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
