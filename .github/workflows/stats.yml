@@ -44,15 +44,21 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Point README to local cards
+      - name: Fetch skill icons and snake
+        continue-on-error: true
         run: |
-          sed -i -E 's#https://github-readme-stats[^"]*/api/top-langs/[^"]*#./profile/top-langs.svg#; s#https://github-readme-stats[^"]*/api\?[^"]*#./profile/stats.svg#' README.md
+          curl -fsSL "https://skillicons.dev/icons?i=cs,python,js,nodejs,react,discord,swift,html,css,sass,postgres,docker,git,github,vscode&theme=dark&perline=15" -o profile/_skills.svg
+          git fetch --depth 1 origin output
+          git show FETCH_HEAD:github-contribution-grid-snake-dark.svg > profile/_snake.svg
+
+      - name: Frame cards as terminal windows
+        run: python3 .github/scripts/frame.py
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/ README.md
+          git add profile/
           if [ -d profile-3d-contrib ]; then git add profile-3d-contrib/; fi
           git commit -m "Update GitHub stats cards" || exit 0
           git push
